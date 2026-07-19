@@ -1,0 +1,29 @@
+button{
+    height: 50px;
+    width: 50px;
+    border-radius: 15px;
+    font-size: 30px;
+    font-family: Lucida Calligraphy;
+    background-color:rgb(11, 139, 148);
+}
+
+#display{
+    height: 40px;
+    width: 250px;
+    border-radius: 20px;
+    font-size: 35px;
+    padding-left: 10px;
+    font-family: Lucida Calligraphy;
+    background-color: lightgrey;
+}
+
+#clear{
+    width: 120px;
+}
+
+div{
+    width: 280px;
+    border-radius: 20px;
+    padding: 30px;
+    border: solid black 3px;
+}
